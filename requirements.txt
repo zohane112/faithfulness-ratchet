@@ -1,0 +1,7 @@
+# The offline demo (synthetic data + scripted ratchet + tests) needs ZERO
+# third-party packages - pure Python 3.9+ standard library.
+#
+# Only `pytest` is optional, for running tests/:
+pytest>=7.0 ; extra == "dev"
+#
+# Real mode (running an actual open model) -> see requirements-real.txt

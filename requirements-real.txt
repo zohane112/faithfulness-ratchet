@@ -1,0 +1,7 @@
+# Only needed for generate.py real mode (running an actual open model).
+torch>=2.2
+transformers>=4.44
+datasets>=2.20
+accelerate>=0.33
+# optional, faster sampling:
+# vllm>=0.5
